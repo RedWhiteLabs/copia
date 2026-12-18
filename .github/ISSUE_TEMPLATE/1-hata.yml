@@ -1,0 +1,29 @@
+name: Hata bildir
+description: Copia beklediğin gibi çalışmadıysa
+labels: [bug]
+body:
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptığını, ne beklediğini ve ne olduğunu yaz. Ekran görüntüsünü buraya sürükleyebilirsin.
+      placeholder: Alt + V ile paneli açtım, Enter’a bastım ama yapıştırmadı.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Copia sürümü
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Yazdıkların ve eklediğin görüntüler herkese açıktır. Kişisel bilgi varsa önce kapat.
