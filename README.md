@@ -2,7 +2,7 @@
 
 # Copia
 
-Pano geçmişi. Kopyaladığın her şeyi saklar, Alt + V ile arayıp yapıştırırsın. Hepsi bilgisayarında kalır.
+Pano geçmişi. Kopyaladığın her şeyi saklar, Alt + V ya da Win + V ile arayıp yapıştırırsın. Hepsi bilgisayarında kalır.
 
 **[Tanıtım sayfası](https://redwhitelabs.github.io/copia/)** | **[CopiaSetup.exe'yi indir](https://github.com/RedWhiteLabs/copia/releases/latest/download/CopiaSetup.exe)** | [Yenilikler](https://github.com/RedWhiteLabs/copia/releases)
 
